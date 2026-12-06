@@ -1,0 +1,31 @@
+# Python env / caches
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# Media: sources and renders stay local
+input/
+output/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+!.claude/skills/**/*.mp4
+!.claude/skills/**/*.mov
+!.claude/skills/**/*.webm
+!.claude/skills/**/*.wav
+!.claude/skills/**/*.mp3
+
+# Whisper / model caches, render scratch
+*.pt
+.remotion/
+out/
+.tmp/
+*.tmp
+.DS_Store
